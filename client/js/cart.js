@@ -101,11 +101,9 @@ function showCart() {
   document.getElementById("cart-total").textContent = formatPrice(getCartTotal());
 }
 
-// checkout comes in the next step (btw it needs login to know who's buying)
+// Checkout button goes to the checkout page
 document.getElementById("checkout-button").addEventListener("click", function () {
-  const message = document.getElementById("checkout-message");
-  message.textContent = "Checkout is coming soon!";
-  message.hidden = false;
+  window.location.href = "checkout.html";
 });
 
 showCart();

@@ -29,23 +29,29 @@
             <form id="signupForm">
               <div class="input-group">
                   <label for="username">Username</label>
-                  <input type="text" id="username" placeholder="your_username" required>
+                  <input type="text" id="username" placeholder="your_username" maxlength="30" autocomplete="username" required>
               </div>
 
               <div class="input-group">
                   <label for="email">Email</label>
-                  <input type="email" id="email" placeholder="your_email@example.com" required>
+                  <input type="email" id="email" placeholder="your_email@example.com" maxlength="50" autocomplete="email" required>
               </div>
 
               <div class="input-group">
                   <label for="password">Password</label>
-                  <input type="password" id="password" placeholder="************" required>
+                  <input type="password" id="password" placeholder="At least 6 characters" minlength="6" autocomplete="new-password" required>
               </div>
+
+              <div class="input-group">
+                  <label for="address">Address</label>
+                  <input type="text" id="address" placeholder="123 Pallet Town Rd, City, State" maxlength="100" autocomplete="street-address" required>
+              </div>
+
+              <!-- errors and "Account created!" show up here -->
+              <p id="message" class="auth-message" hidden></p>
 
               <button type="submit">Sign up</button>
             </form>
-
-            <p id="message"></p>
 
             <div class="divider">OR</div>
 
@@ -53,7 +59,6 @@
                 Already have an account? <a href="index.html">Log in here!</a>
             </div>
         </div>
-
     </div>
     <script src="js/index.js"></script>
   </body>

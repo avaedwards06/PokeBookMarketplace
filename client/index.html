@@ -29,18 +29,19 @@
             <form id="loginForm">
               <div class="input-group">
                   <label for="username">Username</label>
-                  <input type="text" id="username" placeholder="your_username" required>
+                  <input type="text" id="username" placeholder="your_username" maxlength="30" autocomplete="username" required>
               </div>
 
               <div class="input-group">
                   <label for="password">Password</label>
-                  <input type="password" id="password" placeholder="************" required>
+                  <input type="password" id="password" placeholder="Your password" autocomplete="current-password" required>
               </div>
+
+              <!-- errors show up here -->
+              <p id="message" class="auth-message" hidden></p>
 
               <button type="submit">Log in</button>
             </form>
-
-            <p id="message"></p>
 
             <div class="divider">OR</div>
 

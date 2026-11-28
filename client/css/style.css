@@ -93,6 +93,145 @@ body {
   text-align: center;
 }
 
+/* ---------- Top bar (every page) ---------- */
+
+/* Logo on the left, cart + account on the right */
+.site-header {
+  position: sticky;              /* stays at the top while scrolling */
+  top: 0;
+  z-index: 10;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 80px;
+  padding: 0 20px;
+  background: var(--header-blue);
+  border-bottom: 3px solid var(--text-black);
+}
+
+.logo {
+  height: 50px;
+  display: block;
+}
+
+/* Right side: cart and account next to each other */
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+/* Cart icon */
+.cart-button {
+  position: relative;            /* lets the red number sit on its corner */
+  display: block;
+  width: 50px;
+  height: 50px;
+}
+
+.cart-button img {
+  width: 100%;
+  height: 100%;
+}
+
+/* Account button: circle with the first letter + name + arrow */
+.account {
+  position: relative;            /* the menu opens right under it */
+}
+
+.account-button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 12px 5px 5px;
+  border: 2px solid var(--text-black);
+  border-radius: 30px;
+  background: var(--page-white);
+  font-family: "Titillium Web", Arial, sans-serif;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.account-button:hover {
+  background: var(--card-grey);
+}
+
+.account-initial {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--card-bar);
+  color: var(--page-white);
+  line-height: 32px;
+  text-align: center;
+}
+
+.account-name {
+  max-width: 120px;
+  overflow: hidden;
+  text-overflow: ellipsis;       /* long names end with "..." */
+  white-space: nowrap;
+}
+
+/* The dropdown menu */
+.account-menu {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 8px);
+  min-width: 180px;
+  padding: 6px;
+  border: 2px solid var(--text-black);
+  border-radius: 12px;
+  background: var(--page-white);
+  box-shadow: 5px 5px 0 var(--text-black);   /* same bold shadow as the cards */
+}
+
+/* Links and buttons inside the menu look the same */
+.account-menu a,
+.account-menu button {
+  display: block;
+  width: 100%;
+  padding: 10px 12px;
+  border: none;
+  border-radius: 8px;
+  background: none;
+  color: var(--text-black);
+  font-family: Arial, sans-serif;
+  font-size: 15px;
+  text-align: left;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.account-menu a:hover,
+.account-menu button:hover {
+  background: var(--card-grey);
+}
+
+/* Log out in red, with a line above it */
+.account-menu .logout {
+  border-radius: 0 0 8px 8px;
+  color: #c0392b;
+  font-weight: bold;
+}
+
+/* Page titles now live in the white column (market, vendor, cart pages) */
+.page-heading {
+  margin: 0 0 8px;
+  font-family: "Titillium Web", Arial, sans-serif;
+  font-size: 40px;
+  line-height: 1.1;
+}
+
+/* Phones: hide the name, keep the circle */
+@media (max-width: 600px) {
+  .site-header { height: 64px; padding: 0 12px; }
+  .logo { height: 38px; }
+  .cart-button { width: 40px; height: 40px; }
+  .account-name { display: none; }
+}
+
 /* PART 2: PAGE STYLES */
 
 /* ---------- Main page (main.html) ---------- */
@@ -654,4 +793,140 @@ body.register {
 /* sold out: faded */
 .product-card.sold-out {
   opacity: 0.5;
+}
+
+/* ---------- Login / sign-up messages ---------- */
+.auth-message {
+  margin: 4px 0 10px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.auth-message.error {
+  background: #fde8e6;
+  color: #b03a2e;
+}
+
+.auth-message.success {
+  background: #e3f4e8;
+  color: #1e7a3c;
+}
+
+.auth-body button:disabled,
+.place-order:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+
+/* ---------- Checkout page (checkout.html) ---------- */
+
+/* White boxes for "Shipping to" and "Order summary" */
+.checkout-box {
+  margin-bottom: 16px;
+  padding: 14px 18px;
+  border: 2px solid var(--text-black);
+  border-radius: 14px;
+}
+
+.checkout-box-title {
+  margin: 0 0 8px;
+  font-family: "Titillium Web", Arial, sans-serif;
+  font-size: 22px;
+}
+
+.checkout-box p {
+  margin: 2px 0;
+}
+
+.ship-name {
+  font-weight: bold;
+}
+
+.ship-email {
+  color: var(--border-grey);
+  font-size: 14px;
+}
+
+/* One line per item: name + vendor on the left, price on the right */
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 0;
+  border-bottom: 1px solid #dddddd;
+}
+
+.summary-name {
+  margin: 0;
+  font-weight: bold;
+}
+
+.summary-vendor {
+  margin: 2px 0 0;
+  font-size: 13px;
+  color: var(--border-grey);
+}
+
+.summary-price {
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+.summary-total {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 10px;
+  font-family: "Titillium Web", Arial, sans-serif;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+/* "This is a demo store" note */
+.demo-note {
+  margin: 4px 0 14px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: var(--card-grey);
+  font-size: 14px;
+  color: var(--border-grey);
+  text-align: center;
+}
+
+/* Full-width "Place order" button */
+.place-order {
+  width: 100%;
+}
+
+/* Thank-you screen */
+.confirmation {
+  padding: 30px 10px;
+  text-align: center;
+}
+
+.confirmation-icon {
+  width: 70px;
+  height: 70px;
+  margin: 0 auto 12px;
+  border: 3px solid var(--text-black);
+  border-radius: 50%;
+  background: #4caf50;
+  color: var(--page-white);
+  font-size: 40px;
+  line-height: 64px;
+}
+
+.confirmation h2 {
+  margin: 0 0 8px;
+  font-family: "Titillium Web", Arial, sans-serif;
+  font-size: 30px;
+}
+
+.confirmation a.checkout-button {
+  display: inline-block;
+  margin-top: 16px;
+  text-decoration: none;
 }

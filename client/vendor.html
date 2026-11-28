@@ -14,24 +14,41 @@
 </head>
 <body>
 
+  <!-- top bar -->
   <header class="site-header">
     <a href="main.html">
       <img src="images/pokemon_title.png" alt="Pokebook Marketplace" class="logo">
     </a>
 
-    <h1 class="page-title" id="page-title">Vendor</h1>
+    <div class="header-actions">
+      <a href="cart.html" class="cart-button" aria-label="Cart">
+        <img src="images/cart_icon.png" alt="Cart">
+      </a>
 
-    <a href="cart.html" class="cart-button">
-      <img src="images/cart_icon.png" alt="Cart">
-    </a>
+      <div class="account">
+        <button id="account-button" class="account-button"
+                aria-haspopup="true" aria-expanded="false">
+          <span id="account-initial" class="account-initial">T</span>
+          <span id="account-name" class="account-name">Trainer</span>
+          <span aria-hidden="true">&#9662;</span>
+        </button>
+
+        <div id="account-menu" class="account-menu" hidden>
+          <button id="logout-button" class="logout">Log out</button>
+        </div>
+      </div>
+    </div>
   </header>
 
   <main class="page">
     <a href="main.html" class="back-link" id="back-link">&larr; All markets</a>
 
+    <!-- vendor.js puts the vendor's name here -->
+    <h1 class="page-heading" id="page-title">Vendor</h1>
+
     <p id="status" class="status">Loading...</p>
 
-    <!-- Everything this vendor sells -->
+    <!-- everything this vendor sells -->
     <section id="product-section" hidden>
       <h2 class="section-title">Products</h2>
       <div id="product-grid" class="product-grid"></div>
@@ -40,6 +57,7 @@
 
   <script src="js/cart-storage.js"></script>
   <script src="js/product-card.js"></script>
+  <script src="js/header.js"></script>
   <script src="js/vendor.js"></script>
   
 </body>
