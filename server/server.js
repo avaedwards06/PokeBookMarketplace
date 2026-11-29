@@ -67,8 +67,7 @@ app.get("/api/markets/:id", async (req, res) => {
     // In-stock listings from every vendor in this market
     const [products] = await db.query(
       `SELECT VendorSells.ID, VendorSells.ItemID,
-              VendorSells.Title AS Name, VendorSells.Price,
-              VendorSells.Description, VendorSells.Stock,
+              VendorSells.Title AS Name, VendorSells.Price, VendorSells.Stock,
               VendorSells.Photo,
               Vendor.ID AS VendorID, Vendor.Name AS Vendor
        FROM Vendor
@@ -115,8 +114,7 @@ app.get("/api/vendors/:id", async (req, res) => {
     const [products] = await db.query(
       `SELECT VendorSells.ID, VendorSells.ItemID,
               VendorSells.Title AS Name, VendorSells.Price,
-              VendorSells.Description, VendorSells.Stock,
-              VendorSells.Photo
+              VendorSells.Stock, VendorSells.Photo
        FROM VendorSells
        WHERE VendorSells.VendorID = ?
        ORDER BY VendorSells.Title`,

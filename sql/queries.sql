@@ -21,7 +21,7 @@ ORDER BY Name;
 -- 3. Browse a market
 -- Shows in-stock products in one market and who sells them.
 Table: Vendor, VendorSells, Item
-SELECT VendorSells.ID AS ListingID,Item.Name AS Category, VendorSells.Title, VendorSells.Price, VendorSells.Description, Vendor.Name AS Vendor, VendorSells.Stock
+SELECT VendorSells.ID AS ListingID,Item.Name AS Category, VendorSells.Title, VendorSells.Price, Vendor.Name AS Vendor, VendorSells.Stock
 FROM Vendor
 JOIN VendorSells ON VendorSells.VendorID = Vendor.ID
 JOIN Item ON Item.ID = VendorSells.ItemID
@@ -33,7 +33,7 @@ ORDER BY Item.Name, VendorSells.Title;
 -- 4. Search products
 -- Finds in-stock products by name (search bar).
 Table: Item, VendorSells, Vendor, Market
-SELECT VendorSells.ID AS ListingID, Item.Name AS Category, VendorSells.Title, VendorSells.Price, VendorSells.Description, Vendor.Name AS Vendor, Market.Name AS Market
+SELECT VendorSells.ID AS ListingID, Item.Name AS Category, VendorSells.Title, VendorSells.Price, Vendor.Name AS Vendor, Market.Name AS Market
 FROM VendorSells
 JOIN Item ON VendorSells.ItemID = Item.ID
 JOIN Vendor ON Vendor.ID = VendorSells.VendorID
@@ -69,7 +69,7 @@ WHERE OrderItem.OrderID = 9;
 -- 7. My inventory
 -- Shows every product the vendor sells and how many are left.
 Table: VendorSells, Item
-SELECT VendorSells.ID AS ListingID, Item.Name AS Category, VendorSells.Title AS Product, VendorSells.Price, VendorSells.Description, VendorSells.Stock
+SELECT VendorSells.ID AS ListingID, Item.Name AS Category, VendorSells.Title AS Product, VendorSells.Price, VendorSells.Stock
 FROM VendorSells
 JOIN Item ON Item.ID = VendorSells.ItemID
 WHERE VendorSells.VendorID = 2

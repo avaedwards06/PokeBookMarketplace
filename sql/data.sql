@@ -100,7 +100,7 @@ VALUES
 -- VendorSells: each vendor's listings
 -- (must match the real file name exactly)
 -- -------------------------------------------------------------
-INSERT INTO VendorSells (VendorID, ItemID, Title, Price, Description, Photo, Stock)
+INSERT INTO VendorSells (VendorID, ItemID, Title, Price, Photo, Stock)
 VALUES
 ((SELECT ID FROM Vendor WHERE Name = 'Totally Styling'),
  (SELECT ID FROM Item WHERE Name = 'Gloves'),
