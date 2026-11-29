@@ -25,7 +25,7 @@ VALUES
 ('Medium picture'),
 ('Large picture'),
 ('Art sleeve'),
-('Knitted bag charm'),
+('Knit bag charm'),
 ('Vinyl bag charm'),
 ('Metal bag charm'),
 ('Mystery Box Charm'),
