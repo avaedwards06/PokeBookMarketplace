@@ -232,6 +232,71 @@ body {
   .account-name { display: none; }
 }
 
+/* ---------- Search bar in the top bar (every page) ---------- */
+
+/* Takes up the space between the logo and the cart */
+.header-search {
+  flex: 1;
+  max-width: 460px;
+  margin: 0 20px;
+  display: flex;
+  border: 2px solid var(--text-black);
+  border-radius: 30px;
+  background: var(--page-white);
+  overflow: hidden;
+}
+
+.header-search input {
+  flex: 1;
+  min-width: 0;
+  padding: 10px 16px;
+  border: none;
+  font-size: 15px;
+  background: transparent;
+}
+
+.header-search input:focus {
+  outline: none;
+}
+
+/* Soft glow around the whole bar while typing */
+.header-search:focus-within {
+  box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.6);
+}
+
+.header-search button {
+  width: 48px;
+  border: none;
+  border-left: 2px solid var(--text-black);
+  background: var(--card-bar);
+  color: var(--page-white);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.header-search button:hover {
+  opacity: 0.85;
+}
+
+/* Phones: logo + cart + account on top, search bar on its own row below */
+@media (max-width: 600px) {
+  .site-header {
+    height: auto;
+    flex-wrap: wrap;
+    row-gap: 8px;
+    padding: 10px 12px;
+  }
+
+  .header-search {
+    order: 3;
+    flex-basis: 100%;
+    max-width: none;
+    margin: 0;
+  }
+}
+
 /* PART 2: PAGE STYLES */
 
 /* ---------- Main page (main.html) ---------- */

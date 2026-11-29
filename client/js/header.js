@@ -48,3 +48,15 @@ function setupHeader() {
 }
 
 setupHeader();
+
+// Keeps the search words in the search box
+function fillSearchBox() {
+  const input = document.getElementById("search-input");
+  if (!input) return;
+  const words = new URLSearchParams(window.location.search).get("q");
+  if (words && window.location.pathname.endsWith("search.html")) {
+    input.value = words;
+  }
+}
+
+fillSearchBox();
