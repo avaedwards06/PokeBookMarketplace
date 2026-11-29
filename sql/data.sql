@@ -142,7 +142,7 @@ VALUES
  (SELECT ID FROM Item WHERE Name = 'T-Shirt'),
  'Clefairy and Togepi Pink T-Shirt', 15.00,
  'Cozy smooth 100% cotton t-shirt with a subtle Clefairy and Togepidesign. Perfect for lounging or casual outings.',
- 'ClefairyShirt_DENSOKU.jpg', 20),
+ 'ClefairyShirt_DENSOKU.jpeg', 20),
 
  ((SELECT ID FROM Vendor WHERE Name = 'DENSOKU'),
  (SELECT ID FROM Item WHERE Name = 'Long Sleeve Shirt'),
@@ -221,7 +221,7 @@ VALUES
  (SELECT ID FROM Item WHERE Name = 'Chibi Figure'),
  'Chibi Team Rocket Figure Pack', 35.00,
  'Adorable chibi team rocket figures. Perfect for collectors or as a gift for a Pokemon fan.',
- 'ChibiTeamRocketSetPokeFigures.jpg', 12),
+ 'ChibiTeamRocketSet_PokeFigures.jpg', 12),
 
  ((SELECT ID FROM Vendor WHERE Name = 'Poke-figures'),
  (SELECT ID FROM Item WHERE Name = 'Funko Pop'),
@@ -281,7 +281,7 @@ VALUES
  (SELECT ID FROM Item WHERE Name = 'Pokemon Card'),
  'Graded Rainbow Rare Charizard Card', 24.00,
  'Epic Graded Rainbow Rare Charizard card. In Prime condition. Perfect for collectors or as a gift for a Pokemon fan.',
- 'GradedRainbowRareCharizardCard_XTREMECardDeals.jpg', 1),
+ 'GradedRainbowRareCharizardCard_XTREAMCardDeals.jpg', 1),
 
  ((SELECT ID FROM Vendor WHERE Name = 'Charmix'),
  (SELECT ID FROM Item WHERE Name = 'Metal bag charm'),
@@ -293,7 +293,7 @@ VALUES
  (SELECT ID FROM Item WHERE Name = 'Knit bag charm'),
  'Starter Knit Bag Charm', 8.00,
  'Adorable 3" Mystery Starter knit bag charm. Goes perfectly with every back pack. Safe and secure so you never have to worry about losing it!',
- 'KnitStarterKeychain_Charmix.jpg', 14),
+ 'KnitStarterKeychain_Charmix.webp', 14),
 
  ((SELECT ID FROM Vendor WHERE Name = 'Dingle Dangles'),
  (SELECT ID FROM Item WHERE Name = 'Vinyl bag charm'),
@@ -317,7 +317,7 @@ VALUES
  (SELECT ID FROM Item WHERE Name = 'Pokemon Manga'),
  'Pokemon Adventures Volume 1', 12.00,
  'The first volume of the popular Pokemon Adventures manga series.',
- 'PokemonAdventuresVolume1_WondersOfPokemon.jpg', 35),
+ 'PokemonAdventures_Volume1_WondersOfPokemon.jpg', 35),
 
  ((SELECT ID FROM Vendor WHERE Name = 'Wonders of Pokemon'),
  (SELECT ID FROM Item WHERE Name = 'Sticker Books'),
@@ -365,7 +365,7 @@ VALUES
  (SELECT ID FROM Item WHERE Name = 'Pokemon Manga'),
  'Pokemon Scarlet and Violet Volume 1', 12.00,
  'The first volume of the popular Pokemon Scarlet and Violet manga series.',
- 'PokemonScarletAndVioletVolume1_WondersOfPokemon.jpg', 26),
+ 'PokemonScarletandViolet_Volume1_WondersOfPokemon.jpg', 26),
 
  ((SELECT ID FROM Vendor WHERE Name = 'Snorlax Co.'),
  (SELECT ID FROM Item WHERE Name = 'Light'),
@@ -389,7 +389,7 @@ VALUES
  (SELECT ID FROM Item WHERE Name = 'Small Plush'),
  'Venonat Plushie', 13.00,
  '13" Venonat plushie. Adorable pokemon plushie for all bug type fans!',
- 'VenonatSmallPlushie_PokePokePocketPlushies.jpg', 11),
+ 'VenonatSmallPlush_PokePokePocketPlushies.jpg', 11),
 
  ((SELECT ID FROM Vendor WHERE Name = 'Rurururugs!'),
  (SELECT ID FROM Item WHERE Name = 'Doormat'),
@@ -401,7 +401,7 @@ VALUES
  (SELECT ID FROM Item WHERE Name = 'Large Indoor rug'),
  'Mimikyu Large Indoor Rug', 189.00,
  'Meticulously woven 180" by 120" Mimikyu indoor rug. Fits in most living room spaces!',
- 'LargeIndoorRugMimikyu_Rurururugs.webp', 12),
+ 'LargeIndoorMimikyuRug_Rurururugs.webp', 12),
 
  ((SELECT ID FROM Vendor WHERE Name = 'Rob''s Rugs'),
  (SELECT ID FROM Item WHERE Name = 'Bath mat'),
