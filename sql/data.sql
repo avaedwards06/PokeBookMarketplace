@@ -105,49 +105,41 @@ VALUES
 ((SELECT ID FROM Vendor WHERE Name = 'Totally Styling'),
  (SELECT ID FROM Item WHERE Name = 'Gloves'),
  'Vanillite Gloves', 14.95,
- 'Kawaii Cute Frosty Vanillite Inspired Gloves perfect for the chilly Pokemon Catching Season!',
  'Vanillite_Gloves_TotallyStyling.jpg', 43),
 
 ((SELECT ID FROM Vendor WHERE Name = 'Totally Styling'),
  (SELECT ID FROM Item WHERE Name = 'Dress'),
  'Sylveon Costume Dress', 27.75,
- 'Adorale Sylveon costume dress perfect for halloween or cosplay! Runs up to size 5XL.',
  'SylveonCostumeDress_TotallyStyling.jpg', 15),
 
 ((SELECT ID FROM Vendor WHERE Name = 'Totally Styling'),
  (SELECT ID FROM Item WHERE Name = 'Beanie'),
  'Snom Knit Beanie', 15.00,
- 'Cozy Kawaii Cute Knit Snom Beanie perfect for the chilly Pokemon Catching Season!',
  'SnomKnitBeanie_TotallyStyling.jpg', 27),
 
 ((SELECT ID FROM Vendor WHERE Name = 'Totally Styling'),
  (SELECT ID FROM Item WHERE Name = 'Poncho'),
  'Mimikyu Hooded Poncho Cape', 25.00,
- 'Cozy Kawaii Cute Mimikyu Hooded Poncho Cape! Comes in sizes S-5XL. Perfect for the chilly Pokemon Catching Season!',
  'MimikyuPoncho_TotallyStyling.webp', 27),
 
 ((SELECT ID FROM Vendor WHERE Name = 'DENSOKU'),
  (SELECT ID FROM Item WHERE Name = 'Sweatshirt'),
  'Pikachu Hoodie', 36.00,
- 'Sleek, Soft, Irresistible Pikachu Hoodie.',
  'Pikachu_Hoodie_DENSOKU.jpg', 20),
 
 ((SELECT ID FROM Vendor WHERE Name = 'DENSOKU'),
  (SELECT ID FROM Item WHERE Name = 'Sweatpants'),
  'Normal Type Sweatpants', 28.00,
- 'Cozy smooth 100% cotton sweatpants with a subtle Normal Type design. Perfect for lounging or casual outings.',
  'NormalTypeSweatpants_DENSOKU.jpg', 20),
 
 ((SELECT ID FROM Vendor WHERE Name = 'DENSOKU'),
  (SELECT ID FROM Item WHERE Name = 'T-Shirt'),
  'Clefairy and Togepi Pink T-Shirt', 15.00,
- 'Cozy smooth 100% cotton t-shirt with a subtle Clefairy and Togepidesign. Perfect for lounging or casual outings.',
  'ClefairyShirt_DENSOKU.jpeg', 20),
 
  ((SELECT ID FROM Vendor WHERE Name = 'DENSOKU'),
  (SELECT ID FROM Item WHERE Name = 'Long Sleeve Shirt'),
  'Pikachu Long Sleeve Shirt', 22.00,
- 'Cozy smooth 100% cotton Long Sleeve Shirt with a Neon Blue and Green Pikachu Design.',
  'PikachuLongSleeveShirt_DENSOKU.jpg', 10),
 
 
