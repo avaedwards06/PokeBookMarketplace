@@ -150,17 +150,17 @@ VALUES
 
 ((SELECT ID FROM Vendor WHERE Name = 'Julie''s Plushies'),
  (SELECT ID FROM Item WHERE Name = 'Large Plush'),
- 'Large Mosslax Plushie', 40.00,
+ 'Large 30" Mosslax Plushie', 40.00,
  'Mosslax_Plushie_JuliesPlushies.jpg', 10),
 
 ((SELECT ID FROM Vendor WHERE Name = 'Julie''s Plushies'),
  (SELECT ID FROM Item WHERE Name = 'Mini Plush'),
- 'Mini Poliwag Plushie', 10.00,
+ 'Mini 6" Poliwag Plushie', 10.00,
  'Polywag_Plushie_JuliesPlushies.jpg', 169),
 
 ((SELECT ID FROM Vendor WHERE Name = 'Julie''s Plushies'),
  (SELECT ID FROM Item WHERE Name = 'Mega Large Plush'),
- 'Giant Gardevoir Plushie', 200.00,
+ 'Giant 74" Gardevoir Plushie', 200.00,
  'GiantGardevoirPlushie_JuliesPlushies.jpg', 11),
 
 ((SELECT ID FROM Vendor WHERE Name = 'Red and White Art'),
@@ -185,7 +185,7 @@ VALUES
 
  ((SELECT ID FROM Vendor WHERE Name = 'Pokemon Cafe'),
  (SELECT ID FROM Item WHERE Name = 'Bread'),
- 'Eeveelutions Bread Rolls', 38.00,
+ 'Eeveelutions Bread Rolls 9 pack', 38.00,
  'EeveelutionBreadRolls_PokemonCafe.jpg', 20),
 
  ((SELECT ID FROM Vendor WHERE Name = 'Pokemon Cafe'),
@@ -215,7 +215,7 @@ VALUES
 
  ((SELECT ID FROM Vendor WHERE Name = 'Chloe''s Cards'),
  (SELECT ID FROM Item WHERE Name = 'Binder'),
- 'Green Shaymin Binder', 37.00,
+ 'Green Shaymin Binder (Fits 900 cards)', 37.00,
  'ShayminGreenBinder_ChloesCards.webp', 66),
 
  ((SELECT ID FROM Vendor WHERE Name = 'Chloe''s Cards'),
@@ -225,12 +225,12 @@ VALUES
 
  ((SELECT ID FROM Vendor WHERE Name = 'PokeArtistry'),
  (SELECT ID FROM Item WHERE Name = 'Wallet Card'),
- 'Eevee Vaporeon Wallet Card', 24.00,
+ 'Eevee Vaporeon 2" x 3" Wallet Card', 24.00,
  'EeveeVaporeonWalletCard_PokeArtistry.jpg', 7),
 
  ((SELECT ID FROM Vendor WHERE Name = 'PokeArtistry'),
  (SELECT ID FROM Item WHERE Name = 'Small picture'),
- 'Yellow Simple Small Pokemon Print', 12.00,
+ 'Yellow Simple Small 8" Pokemon Print', 12.00,
  'PokemonSmallPicture_PokeArtistry.jpeg', 19),
 
  ((SELECT ID FROM Vendor WHERE Name = 'PokeArtistry'),
@@ -255,27 +255,27 @@ VALUES
 
  ((SELECT ID FROM Vendor WHERE Name = 'Charmix'),
  (SELECT ID FROM Item WHERE Name = 'Metal bag charm'),
- 'Jigglypuff Metal Bag Charm', 8.00,
+ 'Jigglypuff Metal 5" Bag Charm', 8.00,
  'JigglypuffBagCharm_Charmix.jpg', 17),
 
  ((SELECT ID FROM Vendor WHERE Name = 'Charmix'),
  (SELECT ID FROM Item WHERE Name = 'Knit bag charm'),
- 'Starter Knit Bag Charm', 8.00,
+ 'Starter 2" Knit Bag Charm', 8.00,
  'KnitStarterKeychain_Charmix.webp', 14),
 
  ((SELECT ID FROM Vendor WHERE Name = 'Dingle Dangles'),
  (SELECT ID FROM Item WHERE Name = 'Vinyl bag charm'),
- 'Psyduck Vinyl Bag Charm', 8.00,
+ 'Psyduck 3" Vinyl Bag Charm', 8.00,
  'PsyduckVinylBagCharm_DingleDangles.webp', 19),
 
  ((SELECT ID FROM Vendor WHERE Name = 'Dingle Dangles'),
  (SELECT ID FROM Item WHERE Name = 'Mystery Box Charm'),
- 'Mystery Mini Backpack Bag Charm', 12.00,
+ 'Mystery Mini 1" Backpack Bag Charm', 12.00,
  'MysteryMiniBackpackBagCharm_DingleDangles.jpg', 25),
 
  ((SELECT ID FROM Vendor WHERE Name = 'Dingle Dangles'),
  (SELECT ID FROM Item WHERE Name = 'Stuffed bag charm'),
- 'Plush Stuffed Lucario Bag Charm', 7.00,
+ 'Plush Stuffed 4" Lucario Bag Charm', 7.00,
  'StuffedLucarioBagCharm_DingleDangles.png', 25),
 
  ((SELECT ID FROM Vendor WHERE Name = 'Wonders of Pokemon'),
@@ -310,12 +310,12 @@ VALUES
 
  ((SELECT ID FROM Vendor WHERE Name = 'Sturdy Strong Pokemon'),
  (SELECT ID FROM Item WHERE Name = 'Foldable Chair'),
- 'Kids Folding Beach Chair', 12.00,
+ 'Kids 35" Folding Beach Chair', 12.00,
  'PokemonKidsFoldingBeachChair_SturdyStrongPokemon.jpg', 65),
 
  ((SELECT ID FROM Vendor WHERE Name = 'Sturdy Strong Pokemon'),
  (SELECT ID FROM Item WHERE Name = 'Mirror'),
- 'Retro Pokemon Gameboy Mirror', 127.00,
+ 'Retro Pokemon 48"Gameboy Mirror', 127.00,
  'PokemonRetroGameboyMirror_SturdyStrongPokemon.webp', 7),
 
  ((SELECT ID FROM Vendor WHERE Name = 'Wonders of Pokemon'),
@@ -325,50 +325,50 @@ VALUES
 
  ((SELECT ID FROM Vendor WHERE Name = 'Snorlax Co.'),
  (SELECT ID FROM Item WHERE Name = 'Light'),
- 'Sleepy Pikachu Nightlight', 37.00,
+ 'Sleepy Pikachu 15" Nightlight', 37.00,
  'SleepyPikachuNightlight_SnorlaxCo.jpg', 55),
 
  ((SELECT ID FROM Vendor WHERE Name = 'Snorlax Co.'),
  (SELECT ID FROM Item WHERE Name = 'Clock'),
- 'Pastel Pokemon Wall Clock', 25.00,
+ 'Pastel Pokemon 15" Wall Clock', 25.00,
  'PastelPokemonWallClock_SnorlaxCo.jpg', 13),
 
  ((SELECT ID FROM Vendor WHERE Name = 'PokePoke Pocket Plushies'),
  (SELECT ID FROM Item WHERE Name = 'Medium Plush'),
- 'Astronaut Pikachu Plushie', 26.00,
+ 'Medium 20" Astronaut Pikachu Plushie', 26.00,
  'Pikachu_Astronaut_Plushie_PokePokePocketPlushies.jpg', 11),
 
  ((SELECT ID FROM Vendor WHERE Name = 'PokePoke Pocket Plushies'),
  (SELECT ID FROM Item WHERE Name = 'Small Plush'),
- 'Venonat Plushie', 13.00,
+ 'Small 12" Venonat Plushie', 13.00,
  'VenonatSmallPlush_PokePokePocketPlushies.jpg', 11),
 
  ((SELECT ID FROM Vendor WHERE Name = 'Rurururugs!'),
  (SELECT ID FROM Item WHERE Name = 'Doormat'),
- 'Pikachu & Fuecoco Holiday Doormat', 15.00,
+ 'Pikachu & Fuecoco 18" x 30" Holiday Doormat', 15.00,
  'PikachuFuecocoHolidayPokemonDoormat_Rurururugs.jpg', 46),
 
  ((SELECT ID FROM Vendor WHERE Name = 'Rurururugs!'),
  (SELECT ID FROM Item WHERE Name = 'Large Indoor rug'),
- 'Mimikyu Large Indoor Rug', 189.00,
+ 'Mimikyu 70" Large Indoor Rug', 189.00,
  'LargeIndoorMimikyuRug_Rurururugs.webp', 12),
 
  ((SELECT ID FROM Vendor WHERE Name = 'Rob''s Rugs'),
  (SELECT ID FROM Item WHERE Name = 'Bath mat'),
- 'Pikachu Bath Mat', 15.00,
+ 'Pikachu 2ftBath Mat', 15.00,
  'PikachuBathMat_RobsRugs.webp', 22),
 
  ((SELECT ID FROM Vendor WHERE Name = 'Rob''s Rugs'),
  (SELECT ID FROM Item WHERE Name = 'Small Indoor rug'),
- 'Pikachu Small Indoor Rug', 25.00,
+ 'Pikachu Small 25" Indoor Rug', 25.00,
  'PikachuSmallIndoorRug_RobsRugs.jpg', 30),
 
  ((SELECT ID FROM Vendor WHERE Name = 'Rob''s Rugs'),
  (SELECT ID FROM Item WHERE Name = 'Play mat'),
- 'Pokemon Play Mat', 20.00,
+ 'Pokemon 55" x 35" Play Mat', 20.00,
  'PokemonPlayMat_RobsRugs.jpg', 25),
 
  ((SELECT ID FROM Vendor WHERE Name = 'Snorlax Co.'),
  (SELECT ID FROM Item WHERE Name = 'Bean bag chair'),
- 'Snorlax Bean Bag Chair', 37.00,
+ 'Snorlax 45" x 56" Bean Bag Chair', 37.00,
  'SnorlaxBeanBagChair_SnorlaxCo.jpg', 47);
